@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36623.8
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Sellorio.RestClient", "Sellorio.RestClient\Sellorio.RestClient.csproj", "{9216871A-E31B-419F-828D-B927E487193F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = ".github", ".github", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "workflows", "workflows", "{802D0DE0-CFC8-44C7-96CA-40046B8843A2}"
+	ProjectSection(SolutionItems) = preProject
+		.github\workflows\build.yml = .github\workflows\build.yml
+		.github\workflows\release.yml = .github\workflows\release.yml
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9216871A-E31B-419F-828D-B927E487193F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9216871A-E31B-419F-828D-B927E487193F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9216871A-E31B-419F-828D-B927E487193F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9216871A-E31B-419F-828D-B927E487193F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{802D0DE0-CFC8-44C7-96CA-40046B8843A2} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C4E9B402-F35E-4D29-9776-B5A9EE3D029A}
+	EndGlobalSection
+EndGlobal
